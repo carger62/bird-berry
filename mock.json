@@ -1,14 +1,118 @@
 {
   "$schema": "./node_modules/json-server/schema.json",
-  "posts": [
-    { "id": "1", "title": "a title", "views": 100 },
-    { "id": "2", "title": "another title", "views": 200 }
+
+  "camera": {
+    "model": "Waveshare RPi-CAM-F IR",
+    "online": true,
+    "stream": true,
+    "lastImageAt": "2026-12-08T10:30:00Z",
+    "imageUrl": "/images/latest.jpg",
+    "thumbnail": "/images/thumbnails/latest.jpg"
+  },
+
+  "system": {
+    "online": true,
+    "model": "Raspberry Pi Zero 2 W",
+    "hostname": "nestbox-pi",
+    "operatingSystem": "Raspberry Pi OS",
+    "kernelVersion": "6.12.0",
+    "architecture": "aarch64",
+
+    "cpu": {
+      "model": "ARM Cortex-A53",
+      "cores": 4,
+      "frequency": 1000,
+      "usage": 18.5,
+      "temperature": 42.5,
+      "loadAverage": [0.25, 0.18, 0.12]
+    },
+
+    "memory": {
+      "total": 512,
+      "used": 245,
+      "available": 267,
+      "usagePercent": 47.8
+    },
+
+    "storage": {
+      "device": "/dev/mmcblk0",
+      "filesystem": "/",
+      "total": 32000,
+      "used": 8500,
+      "available": 23500,
+      "usagePercent": 26.6
+    },
+
+    "gpu": {
+      "model": "VideoCore IV",
+      "frequency": null,
+      "usage": null
+    },
+
+    "network": {
+      "interface": "wlan0",
+      "connected": true,
+      "ipAddress": "192.168.1.120",
+      "signalStrength": -58,
+      "rxBytes": 125000000,
+      "txBytes": 45000000
+    },
+
+    "power": {
+      "voltage": 5.1,
+      "throttled": false,
+      "throttlingStatus": "OK"
+    },
+
+    "uptime": 86400,
+    "lastUpdatedAt": "2026-12-08T10:30:00Z"
+  },
+
+  "sensors": [
+    {
+      "id": 1,
+      "name": "nest",
+      "model": "BME280",
+      "location": "Nestbox",
+      "i2cAddress": "0x76",
+      "online": true,
+      "temperature": 20.5,
+      "humidity": 80.2,
+      "pressure": 1013.2,
+      "date": "2026-12-08T10:30:00Z",
+      "history": []
+    },
+    {
+      "id": 2,
+      "name": "tech",
+      "model": "BME280",
+      "location": "Technical room",
+      "i2cAddress": "0x77",
+      "online": true,
+      "temperature": 22.4,
+      "humidity": 58.2,
+      "pressure": 1013.5,
+      "date": "2026-12-08T10:30:00Z",
+      "history": []
+    }
   ],
-  "comments": [
-    { "id": "1", "text": "a comment about post 1", "postId": "1" },
-    { "id": "2", "text": "another comment about post 1", "postId": "1" }
-  ],
-  "profile": {
-    "name": "typicode"
-  }
+
+  "images": [
+    {
+      "id": 1,
+      "url": "/images/bird-001.jpg",
+      "thumbnail": "/images/thumbnails/bird-001.jpg",
+      "date": "2026-12-08T09:32:15Z",
+      "confidence": 0.94,
+      "size": 245000
+    },
+    {
+      "id": 2,
+      "url": "/images/bird-002.jpg",
+      "thumbnail": "/images/thumbnails/bird-002.jpg",
+      "date": "2026-12-08T10:14:32Z",
+      "confidence": 0.89,
+      "size": 312000
+    }
+  ]
 }
