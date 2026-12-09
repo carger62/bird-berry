@@ -5,13 +5,14 @@ const currentYear = new Date().getFullYear()
 <template>
   <footer class="footer">
     <div class="footer-content">
-      <span>&copy; {{ currentYear }} BirdBerry. All rights reserved.</span>
-
       <nav class="footer-links">
         <RouterLink to="/about">About</RouterLink>
         <RouterLink to="/privacy">Privacy</RouterLink>
         <RouterLink to="/imprint">Imprint</RouterLink>
       </nav>
+      <span
+        >&copy; {{ currentYear }} <span class="berry">BirdBerry</span>. All rights reserved.</span
+      >
     </div>
   </footer>
 </template>
@@ -35,6 +36,7 @@ const currentYear = new Date().getFullYear()
 .footer-links {
   display: flex;
   gap: 1.5rem;
+  margin-bottom: 0.5rem;
 }
 
 .footer-links a {
@@ -45,6 +47,9 @@ const currentYear = new Date().getFullYear()
 
 .footer-links a:hover {
   color: #111827;
+}
+.berry {
+  color: #ce0140;
 }
 
 @media (max-width: 600px) {
