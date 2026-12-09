@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import FooterBar from './components/FooterBar.vue'
 import NavBar from './components/NavBar.vue'
 </script>
 
@@ -7,6 +8,7 @@ import NavBar from './components/NavBar.vue'
   <main>
     <RouterView />
   </main>
+  <FooterBar />
 </template>
 
 <style scoped></style>
