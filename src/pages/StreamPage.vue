@@ -7,17 +7,16 @@ import Video from '@primeicons/vue/video'
 
 <script setup lang="ts"></script>
 <template>
-  <main class="layout">
-    <section class="main-content">
+  <div class="layout">
+    <div class="main-content">
       <WidgetContainer title="Stream" :icon="Video"></WidgetContainer>
-    </section>
-
-    <aside class="sidebar">
+    </div>
+    <div class="sidebar">
       <WidgetContainer title="Camera" :icon="Camera"></WidgetContainer>
       <WidgetContainer title="Sensor 1" :icon="Microchip"></WidgetContainer>
       <WidgetContainer title="Sensor 2" :icon="Microchip"></WidgetContainer>
-    </aside>
-  </main>
+    </div>
+  </div>
 </template>
 <style scoped>
 .layout {
