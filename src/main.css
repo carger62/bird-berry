@@ -3,7 +3,18 @@
   font-optical-sizing: auto;
 }
 
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
 body {
   margin: 0;
   font-family: inherit;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
 }
