@@ -6,6 +6,7 @@
       "name": "bird-berry",
       "dependencies": {
         "@pinia/colada": "^2.0.2",
+        "@primeicons/vue": "^8.1.0",
         "json-server": "^1.0.0-beta.15",
         "pinia": "^4.0.3",
         "vue": "^3.5.42",
@@ -218,6 +219,12 @@
     "@playwright/test": ["@playwright/test@1.65.2", "", { "dependencies": { "playwright": "1.65.2" }, "bin": { "playwright": "cli.js" } }, "sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg=="],
 
     "@polka/url": ["@polka/url@1.0.0-next.29", "", {}, "sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww=="],
+
+    "@primeicons/core": ["@primeicons/core@8.1.0", "", { "dependencies": { "@primeuix/utils": "^0.8.0" } }, "sha512-1R+ZHF8gBiF6MR2Bro/RQd+fv7BhUywot74t7wZ77YaNk9K8UbgqlqRerur9oWRHTlnmMq8guJ3iQBGxy4Q4zA=="],
+
+    "@primeicons/vue": ["@primeicons/vue@8.1.0", "", { "dependencies": { "@primeicons/core": "8.1.0", "@primeuix/utils": "^0.8.0" }, "peerDependencies": { "vue": "^3" } }, "sha512-lkV4AncOmYsAhRGqa4uSmxrWuaejWHT5z0ZjZdd9bZKgPTevGR96WjJDj4g/pdhkKwUt7IRA9UxXYI3zZ8/X6A=="],
+
+    "@primeuix/utils": ["@primeuix/utils@0.8.3", "", {}, "sha512-UyFtnzxHfG7UqbOqUsjMXpe96h36eDre9Iw+zkZuJHsplHdoXNWgovDkoGZNxw4V5ZUHP1Y3pIu0kJw0OhmT0g=="],
 
     "@rolldown/binding-android-arm-eabi": ["@rolldown/binding-android-arm-eabi@1.4.0", "", { "os": "android", "cpu": "arm" }, "sha512-XvouOmCwiV6erLhn4u3gtzT3RE/tXmtG+0HS4r7t1sbUmSLzK4ZUsi8/dexfb/jGEgmjdh+9vWjsOz6pjpHw0Q=="],
 
