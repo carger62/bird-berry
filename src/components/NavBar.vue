@@ -1,42 +1,34 @@
 <script lang="ts"></script>
 <template>
   <header>
-    <nav>
-      <ul>
-        <img src="/logo.png" alt="Logo" class="logo" />
-        <li><RouterLink to="/">Stream</RouterLink></li>
-        <li><RouterLink to="/gallery">Gallery</RouterLink></li>
-        <li><RouterLink to="/system">System</RouterLink></li>
-      </ul>
+    <nav class="nav">
+      <img src="/logo.png" alt="Logo" class="logo" />
+      <RouterLink to="/">Stream</RouterLink>
+      <RouterLink to="/gallery">Gallery</RouterLink>
+      <RouterLink to="/system">System</RouterLink>
     </nav>
   </header>
 </template>
 <style scoped>
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #fff;
+.nav {
   display: flex;
   align-items: center;
+  gap: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
 }
 
-ul li a {
-  display: block;
+a {
   color: #ce0140;
-  padding: 14px 16px;
   text-decoration: none;
+  transition: font-weight 0.2s ease;
 }
 
-ul li a:hover {
+a:hover {
   font-weight: 500;
 }
 
 .logo {
   height: 50px;
-  width: auto;
-  object-fit: contain;
-  padding-top: 5px;
-  padding-bottom: 5px;
+  padding: 0.5rem 0 0.5rem 0.5rem;
 }
 </style>
