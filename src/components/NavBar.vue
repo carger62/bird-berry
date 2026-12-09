@@ -4,9 +4,9 @@
     <nav>
       <ul>
         <img src="/logo.png" alt="Logo" class="logo" />
-        <li><a href="#">Home</a></li>
-        <li><a href="gallery">Gallery</a></li>
-        <li><a href="system">System</a></li>
+        <li><RouterLink to="/">Stream</RouterLink></li>
+        <li><RouterLink to="/gallery">Gallery</RouterLink></li>
+        <li><RouterLink to="/system">System</RouterLink></li>
       </ul>
     </nav>
   </header>
