@@ -1,0 +1,9 @@
+:root {
+  font-family: 'Rubik', sans-serif;
+  font-optical-sizing: auto;
+}
+
+body {
+  margin: 0;
+  font-family: inherit;
+}
